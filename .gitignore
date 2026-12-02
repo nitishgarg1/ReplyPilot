@@ -1,1 +1,23 @@
-.idea
+# Secrets
+.env
+*.env
+!.env.example
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Backend (Maven)
+target/
+*.class
+*.jar
+*.log
+
+# Frontend
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
